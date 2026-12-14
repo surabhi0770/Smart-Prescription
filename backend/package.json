@@ -1,7 +1,6 @@
 {
   "name": "smart-risk-ddi",
   "private": true,
-  "type": "module",
   "scripts": {
     "ddi:test": "node --test tests/ddi/standardization.test.js",
     "ddi:import": "node scripts/ddi/import.js",
